@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>SQL-Injection-Playground</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="container">
+        <h1>SQL-Injection-Playground</h1>
+
+        <div class="tabs">
+            <button onclick="showTab('social')">Social Media</button>
+            <button onclick="showTab('ecommerce')">E-Commerce</button>
+        </div>
+        <div class="content">
+            <div class="socialmedia">
+                <h2>Wastagram</h2>
+                <input type="text" id="social-username" placeholder="Username">
+                <input type="password" placeholder="Password">
+                <button onclick="sqlAttack('social')">Login</button>
+                <div id="social-result"></div>
+            </div>
+            <div class="ecommerce">
+                <h2>Emanon</h2>
+                <input type="text" id="ecommerce-username" placeholder="Username">
+                <input type="password" placeholder="Password">
+                <button onclick="sqlAttack('ecommerce')">Login</button>
+                <div id="ecommerce-result"></div>
+            </div>
+        </div>
+
+
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>

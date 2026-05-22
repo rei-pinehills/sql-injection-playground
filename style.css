@@ -1,0 +1,90 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: white;
+    font-size: 16px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+h1 {
+    margin-bottom: 20px;
+}
+
+
+.tabs {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.tabs button {
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    background-color: #ddd;
+    border-radius: 5px;
+}
+
+.tabs button.active {
+    background-color: #333;
+    color: white;
+}
+
+.socialmedia,
+.ecommerce {
+    border: 1px solid #ddd;
+    padding: 30px;
+    border-radius: 8px;
+    min-width: 400px;
+    margin: 0 auto;
+}
+
+.socialmedia h2,
+.ecommerce h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.socialmedia input,
+.ecommerce input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 16px;
+    display: block;
+}
+
+.socialmedia button {
+    width: 100%;
+    padding: 10px;
+    background-color: #E1306C;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+
+}
+
+.ecommerce button {
+    width: 100%;
+    padding: 10px;
+    background-color: #0095f6;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
