@@ -21,6 +21,7 @@
                 <input type="text" id="social-username" placeholder="Username">
                 <input type="password" placeholder="Password">
                 <button onclick="sqlAttack('social')">Login</button>
+                <pre id="social-query">SELECT * FROM users WHERE username = '' AND password = '...'</pre>
                 <div id="social-result"></div>
             </div>
             <div class="ecommerce">
@@ -28,6 +29,7 @@
                 <input type="text" id="ecommerce-username" placeholder="Username">
                 <input type="password" placeholder="Password">
                 <button onclick="sqlAttack('ecommerce')">Login</button>
+                <pre id="ecommerce-query">SELECT * FROM users WHERE username = '' AND password = '...'</pre>
                 <div id="ecommerce-result"></div>
             </div>
         </div>

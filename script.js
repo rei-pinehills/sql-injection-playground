@@ -29,5 +29,14 @@ function sqlAttack(type) {
 
     }
 }
+document.getElementById('social-username').addEventListener('input', function () {
+    const val = this.value;
+    document.getElementById('social-query').innerText = `SELECT * FROM users WHERE username = '${val}' AND password = '...'`;
+});
+document.getElementById('ecommerce-username').addEventListener('input', function () {
+    const val = this.value;
+    document.getElementById('ecommerce-query').innerText = `SELECT * FROM users WHERE username = '${val}' AND password = '...'`;
+});
+
 showTab('social');
 
